@@ -279,3 +279,9 @@ Instead of simply reporting what has already happened, AtmoGraph aims to help or
 **From a single disruption to a global ripple effect.**
 
 🌐 **AtmoGraph — See the Connections. Predict the Impact.**
+
+
+## Backend Technology
+
+The AtmoGraph backend uses FastAPI to provide graph data through REST APIs.
+It supports Neo4j database connectivity and environment-based configuration.
