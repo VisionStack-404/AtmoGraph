@@ -339,4 +339,20 @@ AtmoGraph uses FastAPI to expose backend services.
 ### Development Tools
 - Git and GitHub
 - Visual Studio Code
-- PowerShell.
+- PowerShell
+
+
+## Environment Configuration
+
+AtmoGraph uses environment variables to configure its Neo4j database connection.
+
+| Variable | Description |
+|---|---|
+| NEO4J_URI | Neo4j database connection address |
+| NEO4J_USERNAME | Database authentication username |
+| NEO4J_PASSWORD | Database authentication password |
+| NEO4J_DATABASE | Name of the Neo4j database |
+
+Keep actual credentials in the local backend `.env` file.
+Never commit passwords or sensitive configuration values to GitHub.
+Use `backend/.env.example` as the configuration template.
