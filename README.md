@@ -278,4 +278,4 @@ Instead of simply reporting what has already happened, AtmoGraph aims to help or
 
 **From a single disruption to a global ripple effect.**
 
-🌐 **AtmoGraph — See the Connections. Predict the Impact.**
+🌐 **AtmoGraph — See the Connections. Predict the Impact.*
