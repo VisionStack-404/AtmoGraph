@@ -339,4 +339,4 @@ AtmoGraph uses FastAPI to expose backend services.
 ### Development Tools
 - Git and GitHub
 - Visual Studio Code
-- PowerShell
+- PowerShell.
