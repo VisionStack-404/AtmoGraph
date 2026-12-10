@@ -285,3 +285,10 @@ Instead of simply reporting what has already happened, AtmoGraph aims to help or
 
 The AtmoGraph backend uses FastAPI to provide graph data through REST APIs.
 It supports Neo4j database connectivity and environment-based configuration.
+
+## Backend Setup
+
+1. Install the backend dependencies using `pip install -r backend/requirements.txt`.
+2. Create a `.env` file inside the backend directory.
+3. Configure the Neo4j connection details using `.env.example`.
+4. Start the FastAPI server using Uvicorn.
