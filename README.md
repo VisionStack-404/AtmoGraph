@@ -292,3 +292,15 @@ It supports Neo4j database connectivity and environment-based configuration.
 2. Create a `.env` file inside the backend directory.
 3. Configure the Neo4j connection details using `.env.example`.
 4. Start the FastAPI server using Uvicorn.
+
+## Graph Data Overview
+
+AtmoGraph represents global mineral supply-chain relationships through a connected graph.
+
+The graph includes:
+- Country nodes
+- Mineral nodes
+- Import source records
+- Disruption event nodes
+
+The backend retrieves graph nodes and relationships to support frontend visualization and exploration.
