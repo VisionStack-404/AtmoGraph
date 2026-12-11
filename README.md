@@ -304,3 +304,16 @@ The graph includes:
 - Disruption event nodes
 
 The backend retrieves graph nodes and relationships to support frontend visualization and exploration.
+
+## API Overview
+
+AtmoGraph uses FastAPI to expose backend services.
+
+### Graph API
+- Endpoint: `/api/graph`
+- Method: `GET`
+- Purpose: Retrieves graph nodes and relationships for frontend visualization.
+
+### Health Monitoring
+- Endpoint: `/health/ready`
+- Purpose: Checks whether the backend and its required database connection are ready.
