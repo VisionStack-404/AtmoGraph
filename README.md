@@ -316,4 +316,4 @@ AtmoGraph uses FastAPI to expose backend services.
 
 ### Health Monitoring
 - Endpoint: `/health/ready`
-- Purpose: Checks whether the backend and its required database connection are ready.
+- Purpose: Checks whether the backend and its required database connection are ready..
