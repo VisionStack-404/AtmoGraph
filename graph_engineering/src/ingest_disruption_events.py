@@ -15,11 +15,10 @@ from neo4j import GraphDatabase
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
 EVENTS_FILE = (
-    PROJECT_ROOT
-    / "data"
-    / "processed"
-    / "nlp_events"
-    / "disruption_events.json"
+    PROJECT_ROOT.parent
+    / "my_nlp_work"
+    / "outputs"
+    / "normalized_events.json"
 )
 
 load_dotenv(PROJECT_ROOT / ".env")
