@@ -36,6 +36,13 @@ GRAPH_FILE = (
     / "graph.json"
 )
 
+NLP_EVENTS_FILE = (
+    PROJECT_ROOT
+    / "my_nlp_work"
+    / "outputs"
+    / "normalized_events.json"
+)
+
 driver = None
 
 
@@ -374,3 +381,40 @@ def get_node(node_id: str):
         status_code=404,
         detail=f"Node '{node_id}' not found"
     )
+
+
+@app.get("/api/disruptions")
+def get_disruptions():
+
+    if not NLP_EVENTS_FILE.exists():
+        raise HTTPException(
+            status_code=404,
+            detail="NLP normalized events file not found"
+        )
+
+    try:
+        with NLP_EVENTS_FILE.open("r", encoding="utf-8") as file:
+            events = json.load(file)
+
+        if not isinstance(events, list):
+            raise ValueError("NLP events data must be a JSON list")
+
+        return {
+            "total_events": len(events),
+            "data_source": "NLP normalized events",
+            "events": events
+        }
+
+    except json.JSONDecodeError:
+        logger.exception("Invalid NLP events JSON file.")
+        raise HTTPException(
+            status_code=500,
+            detail="NLP events JSON file is invalid"
+        )
+
+    except Exception:
+        logger.exception("Failed to load NLP disruption events.")
+        raise HTTPException(
+            status_code=500,
+            detail="Failed to load NLP disruption events"
+        )

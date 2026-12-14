@@ -1,6 +1,7 @@
 
 import { useCallback, useEffect, useMemo, useState } from "react";
 import axios from "axios";
+import DisruptionPanel from "./DisruptionPanel";
 
 import {
   ReactFlow,
@@ -546,6 +547,8 @@ function GraphDashboard() {
             <strong className="small-value">Neo4j</strong>
           </div>
         </section>
+
+        <DisruptionPanel />
 
         {error && <div className="error-banner">{error}</div>}
 
